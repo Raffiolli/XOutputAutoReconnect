@@ -1,0 +1,6 @@
+# Binaries and runtime files
+*.exe
+*.dll
+*.pdb
+*.log
+settings.json
